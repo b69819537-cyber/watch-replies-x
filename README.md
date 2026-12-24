@@ -20,7 +20,7 @@ Read WhatsApp, Telegram, SMS and other notifications on your CMF Watch Pro 2 and
 6. **Watch:** open the app list → **Custom Apps** → **Watch Replies X**. Tap a message to open it and answer with a quick reply. **History** holds earlier messages; **Settings** has the vibration switch and **Clear history**.
 7. **Language:** the **Language** card in the phone app changes the phone app, the default quick replies and the log. The watch app stays in English. Messages in other scripts are written in Latin letters by the phone (Persian and Arabic as readable Finglish); Cyrillic is shown as written. A quick reply set in another script goes out in that script, although the watch shows it in Latin letters.
 
-Messages travel only over the phone–watch Bluetooth link; nothing is uploaded. The watch app source is in `store/apps/watch-replies-x/` (submitted to the FMC store, PR #241 in `fmctools/apps`).
+Messages travel only over the phone–watch Bluetooth link; nothing is uploaded. The watch app source is in `store/apps/watch-replies-x/` (version 4.0 is published in the FMC store; 4.1 is in PR #243 in `fmctools/apps`).
 
 ---
 
@@ -36,7 +36,7 @@ Messages travel only over the phone–watch Bluetooth link; nothing is uploaded.
 ۶. **ساعت:** فهرست برنامه‌ها → **Custom Apps** → **Watch Replies X**. روی پیام بزن تا باز شود و با پاسخ سریع جواب بده. پیام‌های قبلی در **History** هستند؛ کلید لرزش و **Clear history** در **Settings** هستند.
 ۷. **زبان:** کارت **زبان** در اپ گوشی، زبان اپ گوشی، پاسخ‌های سریع پیش‌فرض و گزارش‌ها را عوض می‌کند. اپ ساعت انگلیسی می‌ماند. متن زبان‌های دیگر را گوشی به حروف لاتین می‌نویسد (فارسی و عربی به شکل فینگلیش خوانا)؛ سیریلیک همان‌طور که نوشته شده نشان داده می‌شود. پاسخ سریع به زبان دیگر روی ساعت لاتین دیده می‌شود ولی به همان زبان اصلی فرستاده می‌شود.
 
-پیام‌ها فقط از راه بلوتوث گوشی و ساعت جابه‌جا می‌شوند و جایی آپلود نمی‌شوند. سورس اپ ساعت در `store/apps/watch-replies-x/` است (فرستاده‌شده به فروشگاه FMC، PR شمارهٔ ۲۴۱ در `fmctools/apps`).
+پیام‌ها فقط از راه بلوتوث گوشی و ساعت جابه‌جا می‌شوند و جایی آپلود نمی‌شوند. سورس اپ ساعت در `store/apps/watch-replies-x/` است (نسخهٔ ۴.۰ در فروشگاه FMC منتشر شد؛ نسخهٔ ۴.۱ در PR شمارهٔ ۲۴۳ در `fmctools/apps`).
 
 ---
 
@@ -52,7 +52,7 @@ Messages travel only over the phone–watch Bluetooth link; nothing is uploaded.
 6. **手表：** 应用列表 → **Custom Apps** → **Watch Replies X**。点按消息打开，并用快速回复作答。**History** 中是较早的消息；**Settings** 中有振动开关和 **Clear history**。
 7. **语言：** 手机应用中的**语言**卡片更改手机应用、默认快速回复和日志的语言。手表应用保持英文。其他文字的消息由手机转换为拉丁字母；西里尔文字按原样显示。
 
-消息只通过手机与手表的蓝牙连接传输，不会上传。手表应用源码位于 `store/apps/watch-replies-x/`（已提交到 FMC 商店，fmctools/apps 的 PR #241）。
+消息只通过手机与手表的蓝牙连接传输，不会上传。手表应用源码位于 `store/apps/watch-replies-x/`（已提交到 FMC 商店，fmctools/apps 的 PR #243）。
 
 ---
 
@@ -68,7 +68,7 @@ Messages travel only over the phone–watch Bluetooth link; nothing is uploaded.
 6. **Часы:** список приложений → **Custom Apps** → **Watch Replies X**. Нажмите на сообщение, чтобы открыть его, и ответьте быстрым ответом. Прошлые сообщения — в **History**; переключатель вибрации и **Clear history** — в **Settings**.
 7. **Язык:** карточка **Язык** в приложении на телефоне меняет язык приложения, быстрых ответов по умолчанию и журнала. Приложение часов остаётся на английском. Текст на других письменностях телефон переводит в латинские буквы; кириллица показывается как есть.
 
-Сообщения передаются только по Bluetooth между телефоном и часами, ничего не загружается в интернет. Исходный код приложения часов — в `store/apps/watch-replies-x/` (отправлено в магазин FMC, PR #241 в fmctools/apps).
+Сообщения передаются только по Bluetooth между телефоном и часами, ничего не загружается в интернет. Исходный код приложения часов — в `store/apps/watch-replies-x/` (отправлено в магазин FMC, PR #243 в fmctools/apps).
 
 ---
 
@@ -84,7 +84,7 @@ Lee las notificaciones de WhatsApp, Telegram, SMS y otras apps en tu CMF Watch P
 6. **Reloj:** lista de apps → **Custom Apps** → **Watch Replies X**. Toca un mensaje para abrirlo y responde con una respuesta rápida. **History** guarda los mensajes anteriores; **Settings** tiene el interruptor de vibración y **Clear history**.
 7. **Idioma:** la tarjeta **Idioma** de la app del teléfono cambia la app, las respuestas rápidas por defecto y el registro. La app del reloj sigue en inglés. El texto en otras escrituras lo convierte el teléfono a letras latinas; el cirílico se muestra tal cual.
 
-Los mensajes viajan solo por el enlace Bluetooth entre teléfono y reloj; no se sube nada. El código de la app del reloj está en `store/apps/watch-replies-x/` (enviado a la tienda FMC, PR #241 en fmctools/apps).
+Los mensajes viajan solo por el enlace Bluetooth entre teléfono y reloj; no se sube nada. El código de la app del reloj está en `store/apps/watch-replies-x/` (enviado a la tienda FMC, PR #243 en fmctools/apps).
 
 ---
 
@@ -100,7 +100,7 @@ Los mensajes viajan solo por el enlace Bluetooth entre teléfono y reloj; no se 
 ٦. **الساعة:** قائمة التطبيقات → **Custom Apps** → **Watch Replies X**. اضغط على الرسالة لفتحها ورد برد سريع. الرسائل السابقة في **History**؛ ومفتاح الاهتزاز و**Clear history** في **Settings**.
 ٧. **اللغة:** بطاقة **اللغة** في تطبيق الهاتف تغيّر لغة التطبيق والردود السريعة الافتراضية والسجل. يبقى تطبيق الساعة بالإنجليزية. النصوص بالكتابات الأخرى يحوّلها الهاتف إلى حروف لاتينية؛ والسيريلية تظهر كما هي.
 
-الرسائل تنتقل فقط عبر اتصال البلوتوث بين الهاتف والساعة ولا تُرفع إلى أي مكان. مصدر تطبيق الساعة في `store/apps/watch-replies-x/` (مُرسل إلى متجر FMC، PR رقم ٢٤١ في fmctools/apps).
+الرسائل تنتقل فقط عبر اتصال البلوتوث بين الهاتف والساعة ولا تُرفع إلى أي مكان. مصدر تطبيق الساعة في `store/apps/watch-replies-x/` (مُرسل إلى متجر FMC، PR رقم ٢٤٣ في fmctools/apps).
 
 ---
 
@@ -116,7 +116,7 @@ CMF Watch Pro 2 पर WhatsApp, Telegram, SMS और अन्य सूचन�
 6. **घड़ी:** ऐप सूची → **Custom Apps** → **Watch Replies X**। संदेश खोलने के लिए उस पर टैप करें और त्वरित जवाब से उत्तर दें। पुराने संदेश **History** में हैं; कंपन स्विच और **Clear history** **Settings** में हैं।
 7. **भाषा:** फ़ोन ऐप का **भाषा** कार्ड फ़ोन ऐप, डिफ़ॉल्ट त्वरित जवाब और लॉग की भाषा बदलता है। घड़ी ऐप अंग्रेज़ी में ही रहता है। दूसरी लिपि का टेक्स्ट फ़ोन लैटिन अक्षरों में बदलता है; सिरिलिक जैसा है वैसा दिखता है।
 
-संदेश केवल फ़ोन और घड़ी के ब्लूटूथ लिंक से जाते हैं, कहीं अपलोड नहीं होते। घड़ी ऐप का सोर्स `store/apps/watch-replies-x/` में है (FMC स्टोर में भेजा गया, fmctools/apps में PR #241)।
+संदेश केवल फ़ोन और घड़ी के ब्लूटूथ लिंक से जाते हैं, कहीं अपलोड नहीं होते। घड़ी ऐप का सोर्स `store/apps/watch-replies-x/` में है (FMC स्टोर में भेजा गया, fmctools/apps में PR #243)।
 
 ---
 
@@ -132,7 +132,7 @@ Lis les notifications WhatsApp, Telegram, SMS et d'autres apps sur ta CMF Watch 
 6. **Montre :** liste des apps → **Custom Apps** → **Watch Replies X**. Touche un message pour l'ouvrir et réponds avec une réponse rapide. **History** contient les messages précédents ; **Settings** a l'interrupteur de vibration et **Clear history**.
 7. **Langue :** la carte **Langue** de l'app du téléphone change la langue de l'app, des réponses rapides par défaut et du journal. L'app de la montre reste en anglais. Le texte dans une autre écriture est converti en lettres latines par le téléphone ; le cyrillique s'affiche tel quel.
 
-Les messages passent uniquement par la liaison Bluetooth téléphone–montre ; rien n'est envoyé en ligne. Le code de l'app de la montre est dans `store/apps/watch-replies-x/` (soumis au magasin FMC, PR #241 dans fmctools/apps).
+Les messages passent uniquement par la liaison Bluetooth téléphone–montre ; rien n'est envoyé en ligne. Le code de l'app de la montre est dans `store/apps/watch-replies-x/` (soumis au magasin FMC, PR #243 dans fmctools/apps).
 
 ---
 
@@ -148,7 +148,7 @@ Lies WhatsApp-, Telegram-, SMS- und andere Benachrichtigungen auf deiner CMF Wat
 6. **Uhr:** App-Liste → **Custom Apps** → **Watch Replies X**. Tippe eine Nachricht an, um sie zu öffnen, und antworte mit einer Schnellantwort. **History** enthält frühere Nachrichten; **Settings** hat den Vibrationsschalter und **Clear history**.
 7. **Sprache:** Die Karte **Sprache** in der Telefon-App ändert die Sprache der App, der Standard-Schnellantworten und des Protokolls. Die Uhr-App bleibt auf Englisch. Text in anderer Schrift wandelt das Telefon in lateinische Buchstaben um; Kyrillisch wird unverändert angezeigt.
 
-Nachrichten laufen nur über die Bluetooth-Verbindung zwischen Telefon und Uhr; nichts wird hochgeladen. Der Quellcode der Uhr-App liegt in `store/apps/watch-replies-x/` (beim FMC-Store eingereicht, PR #241 in fmctools/apps).
+Nachrichten laufen nur über die Bluetooth-Verbindung zwischen Telefon und Uhr; nichts wird hochgeladen. Der Quellcode der Uhr-App liegt in `store/apps/watch-replies-x/` (beim FMC-Store eingereicht, PR #243 in fmctools/apps).
 
 ---
 
@@ -164,4 +164,4 @@ WhatsApp, Telegram, SMS ve diğer bildirimleri CMF Watch Pro 2'de oku ve hızlı
 6. **Saat:** uygulama listesi → **Custom Apps** → **Watch Replies X**. Bir mesaja dokunup aç ve hızlı yanıtla cevapla. Önceki mesajlar **History**'de; titreşim anahtarı ve **Clear history** **Settings**'te.
 7. **Dil:** telefon uygulamasındaki **Dil** kartı uygulamanın, varsayılan hızlı yanıtların ve günlüğün dilini değiştirir. Saat uygulaması İngilizce kalır. Başka yazı sistemindeki metni telefon Latin harflerine çevirir; Kiril olduğu gibi görünür.
 
-Mesajlar yalnızca telefon ile saat arasındaki Bluetooth bağlantısından geçer; hiçbir yere yüklenmez. Saat uygulamasının kaynak kodu `store/apps/watch-replies-x/` içindedir (FMC mağazasına gönderildi, fmctools/apps PR #241).
+Mesajlar yalnızca telefon ile saat arasındaki Bluetooth bağlantısından geçer; hiçbir yere yüklenmez. Saat uygulamasının kaynak kodu `store/apps/watch-replies-x/` içindedir (FMC mağazasına gönderildi, fmctools/apps PR #243).
