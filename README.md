@@ -2,9 +2,9 @@
 
 Read WhatsApp, Telegram, SMS and other notifications on your **CMF Watch Pro 2** and answer them with quick replies.
 
-**Download:** [watch-replies-x-phone.apk](watch-replies-x-phone.apk) (Android 12+, 1.1 MB, version 4.0)
+**Download:** [watch-replies-x-phone.apk](watch-replies-x-phone.apk) (Android 12+, 1.1 MB, version 4.1)
 
-The watch app is built with the watch's stock look (`cmf-look`): stock fonts, rows and screens. Its own screens are in English and show Latin and Cyrillic text as written; the phone transliterates other scripts (Persian, Arabic, Chinese, Hindi, …) to Latin letters. The phone app has ten languages. Not tested on a real phone and watch yet.
+The watch app is built with the watch's stock look (`cmf-look`): stock fonts, rows and screens. Its own screens are in English and show Latin and Cyrillic text as written; the phone writes other scripts (Persian, Arabic, Chinese, Hindi, …) in Latin letters. Persian and Arabic come out as readable Finglish (سلام -> salam, چطوری -> chetori), and a quick reply set in Persian, Arabic, Chinese or Hindi is sent to the contact in that language, not in the Latin form shown on the watch. The phone app has ten languages. Not tested on a real phone and watch yet.
 
 ---
 
@@ -18,7 +18,7 @@ Read WhatsApp, Telegram, SMS and other notifications on your CMF Watch Pro 2 and
 4. **Watch (app):** keep Nothing X connected and the watch on its home screen. In the phone app tap **Update** to install the watch package that is inside the APK.
 5. In the phone app tap **“Connect to watch”**.
 6. **Watch:** open the app list → **Custom Apps** → **Watch Replies X**. Tap a message to open it and answer with a quick reply. **History** holds earlier messages; **Settings** has the vibration switch and **Clear history**.
-7. **Language:** the **Language** card in the phone app changes the phone app, the default quick replies and the log. The watch app stays in English. Messages in other scripts are converted to Latin letters by the phone; Cyrillic is shown as written.
+7. **Language:** the **Language** card in the phone app changes the phone app, the default quick replies and the log. The watch app stays in English. Messages in other scripts are written in Latin letters by the phone (Persian and Arabic as readable Finglish); Cyrillic is shown as written. A quick reply set in another script goes out in that script, although the watch shows it in Latin letters.
 
 Messages travel only over the phone–watch Bluetooth link; nothing is uploaded. The watch app source is in `store/apps/watch-replies-x/` (submitted to the FMC store, PR #241 in `fmctools/apps`).
 
@@ -26,7 +26,7 @@ Messages travel only over the phone–watch Bluetooth link; nothing is uploaded.
 
 ## فارسی
 
-پیام‌های واتساپ، تلگرام، پیامک و اعلان‌های دیگر را روی CMF Watch Pro 2 بخوان و با پاسخ سریع جواب بده. اپ ساعت با ظاهر اصلی ساعت ساخته شده؛ رابطش انگلیسی است و متن لاتین و سیریلیک را همان‌طور که نوشته شده نشان می‌دهد. متن زبان‌های دیگر را اپ گوشی به حروف لاتین برمی‌گرداند.
+پیام‌های واتساپ، تلگرام، پیامک و اعلان‌های دیگر را روی CMF Watch Pro 2 بخوان و با پاسخ سریع جواب بده. اپ ساعت با ظاهر اصلی ساعت ساخته شده؛ رابطش انگلیسی است و متن لاتین و سیریلیک را همان‌طور که نوشته شده نشان می‌دهد. متن زبان‌های دیگر را اپ گوشی به حروف لاتین می‌نویسد: فارسی و عربی به شکل فینگلیش خوانا (سلام ← salam، چطوری ← chetori). پاسخ سریعی که به فارسی یا هر خط دیگری نوشته شده باشد به همان زبان اصلی به مخاطب فرستاده می‌شود.
 
 ۱. **گوشی:** فایل `watch-replies-x-phone.apk` را روی گوشی اندروید (۱۲ یا جدیدتر) نصب کن؛ اگر اندروید پرسید، نصب برنامه‌های ناشناس را اجازه بده.
 ۲. برنامهٔ **Watch Replies X** را باز کن و دسترسی اعلان‌ها، بلوتوث و دستگاه‌های اطراف را اجازه بده.
@@ -34,7 +34,7 @@ Messages travel only over the phone–watch Bluetooth link; nothing is uploaded.
 ۴. **ساعت (برنامه):** Nothing X را وصل نگه دار و ساعت را روی صفحهٔ اصلی بگذار. در اپ گوشی دکمهٔ **به‌روزرسانی** را بزن تا بستهٔ اپ ساعت که داخل APK است نصب شود.
 ۵. در اپ گوشی **«اتصال به ساعت»** را بزن.
 ۶. **ساعت:** فهرست برنامه‌ها → **Custom Apps** → **Watch Replies X**. روی پیام بزن تا باز شود و با پاسخ سریع جواب بده. پیام‌های قبلی در **History** هستند؛ کلید لرزش و **Clear history** در **Settings** هستند.
-۷. **زبان:** کارت **زبان** در اپ گوشی، زبان اپ گوشی، پاسخ‌های سریع پیش‌فرض و گزارش‌ها را عوض می‌کند. اپ ساعت انگلیسی می‌ماند. متن زبان‌های دیگر را گوشی به حروف لاتین برمی‌گرداند؛ سیریلیک همان‌طور که نوشته شده نشان داده می‌شود.
+۷. **زبان:** کارت **زبان** در اپ گوشی، زبان اپ گوشی، پاسخ‌های سریع پیش‌فرض و گزارش‌ها را عوض می‌کند. اپ ساعت انگلیسی می‌ماند. متن زبان‌های دیگر را گوشی به حروف لاتین می‌نویسد (فارسی و عربی به شکل فینگلیش خوانا)؛ سیریلیک همان‌طور که نوشته شده نشان داده می‌شود. پاسخ سریع به زبان دیگر روی ساعت لاتین دیده می‌شود ولی به همان زبان اصلی فرستاده می‌شود.
 
 پیام‌ها فقط از راه بلوتوث گوشی و ساعت جابه‌جا می‌شوند و جایی آپلود نمی‌شوند. سورس اپ ساعت در `store/apps/watch-replies-x/` است (فرستاده‌شده به فروشگاه FMC، PR شمارهٔ ۲۴۱ در `fmctools/apps`).
 
