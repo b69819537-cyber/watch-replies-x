@@ -1,11 +1,13 @@
 # Watch Replies X
 
-**Version 5.0.0 · نسخهٔ ۵**
+**Version 5.1.0 · phone app 5.1 · watch app 5 · نسخهٔ ۵.۱**
 
 Read and reply to phone notifications from your CMF Watch Pro 2 — in ten languages:
 فارسی · English · 简体中文 · Русский · Español · العربية · हिन्दी · Français · Deutsch · Türkçe
 
 **Download:** [watch-replies-x-phone.apk](watch-replies-x-phone.apk) (Android 12+, 1.1 MB)
+
+**New in 5.1 (phone app only):** a reply typed on the watch is sent directly through the notification's own reply action again. The reply action is read from the live notification on the phone (even when the app rebuilt it), so replies no longer fall back to the clipboard; the clipboard is used only when the source app has no direct reply. The watch app is still version 5.
 
 ---
 
@@ -29,6 +31,8 @@ Messages travel only over the phone–watch Bluetooth link; nothing is uploaded.
 ## فارسی
 
 WhatsApp، Telegram، SMS و اعلان‌های برنامه‌های دیگر را روی **CMF Watch Pro 2** ببین و از روی ساعت جواب بده — با پاسخ سریع یا متن تایپ‌شده.
+
+**تازه در ۵.۱ (فقط اپ گوشی):** متن تایپ‌شده روی ساعت دوباره مستقیم در همان اعلان فرستاده می‌شود و دیگر به‌جای ارسال در کلیپ‌بورد کپی نمی‌شود؛ اکشن پاسخ از خودِ اعلان زندهٔ گوشی خوانده می‌شود. اپ ساعت همان نسخهٔ ۵ است.
 
 ۱. **گوشی:** فایل `watch-replies-x-phone.apk` را روی گوشی اندروید ۱۲ به بالا نصب کن. اگر پرسید، «نصب از منابع ناشناس» را اجازه بده.
 ۲. برنامهٔ **Watch Replies X** را باز کن و اجازهٔ بلوتوث (دستگاه‌های اطراف) را بده.
