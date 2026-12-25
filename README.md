@@ -1,5 +1,7 @@
 # Watch Replies X
 
+**Version 1.0.0 · نسخهٔ ۱**
+
 Read and reply to phone notifications from your CMF Watch Pro 2 — in ten languages:
 فارسی · English · 简体中文 · Русский · Español · العربية · हिन्दी · Français · Deutsch · Türkçe
 
