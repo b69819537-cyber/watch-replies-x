@@ -1,13 +1,17 @@
 # Watch Replies X
 
-**Version 5.1.0 · phone app 5.1 · watch app 5 · نسخهٔ ۵.۱**
+**Version 5.2.0 · phone app 5.2 · watch app 5 · نسخهٔ ۵.۲**
 
 Read and reply to phone notifications from your CMF Watch Pro 2 — in ten languages:
 فارسی · English · 简体中文 · Русский · Español · العربية · हिन्दी · Français · Deutsch · Türkçe
 
 **Download:** [watch-replies-x-phone.apk](watch-replies-x-phone.apk) (Android 12+, 1.1 MB)
 
-**New in 5.1 (phone app only):** a reply typed on the watch is sent directly through the notification's own reply action again. The reply action is read from the live notification on the phone (even when the app rebuilt it), so replies no longer fall back to the clipboard; the clipboard is used only when the source app has no direct reply. The watch app is still version 5.
+**Privacy warning:** Watch Replies X sends sender names, message text and your replies over the watch's Bluetooth app channel without encryption. Another Bluetooth device in range may be able to read them or send data to the app. Do not use it for sensitive or confidential conversations.
+
+**هشدار حریم خصوصی:** Watch Replies X نام فرستنده، متن پیام‌ها و پاسخ‌هایت را بدون رمزنگاری از کانال بلوتوث برنامهٔ ساعت می‌فرستد. ممکن است دستگاه بلوتوثی دیگری در اطراف بتواند آن‌ها را بخواند یا داده‌ای به برنامه بفرستد. برای گفت‌وگوهای حساس یا محرمانه از آن استفاده نکن.
+
+**New in 5.2:** the watch app remembers which message the keyboard was opened for (id and sender), so a message that arrives while you type can no longer take over the reply target or the "Reply to" header. The phone app now shows the privacy warning before you turn on notification access. Phone app 5.2 (versionCode 7); watch app 5 (store version 5.0.0). Replies typed on the watch are sent directly through the notification's own reply action (5.1); the clipboard is used only when the source app has no direct reply.
 
 ---
 
@@ -24,7 +28,7 @@ Read WhatsApp, Telegram, SMS and other notifications on your **CMF Watch Pro 2**
 7. **Language:** in the phone app open the **Language** card and pick your language. Close and reopen the watch app with the crown if it was open.
 8. **Test:** tap **“Send a test message to the watch”**. Answer with a quick reply or **Type reply**.
 
-Messages travel only over the phone–watch Bluetooth link; nothing is uploaded. The watch app is a `no_std` Rust app for the CMF Watch Pro 2 with patched firmware and App Loader; it has not been tested on a real phone and watch yet.
+Messages travel only over the phone–watch Bluetooth link without encryption; nothing is uploaded. The watch app is a `no_std` Rust app for the CMF Watch Pro 2 with patched firmware and App Loader; the 5.0 app was tried on a real phone and watch by the author, and the 5.2 fixes are covered by host tests.
 
 ---
 
@@ -32,7 +36,7 @@ Messages travel only over the phone–watch Bluetooth link; nothing is uploaded.
 
 WhatsApp، Telegram، SMS و اعلان‌های برنامه‌های دیگر را روی **CMF Watch Pro 2** ببین و از روی ساعت جواب بده — با پاسخ سریع یا متن تایپ‌شده.
 
-**تازه در ۵.۱ (فقط اپ گوشی):** متن تایپ‌شده روی ساعت دوباره مستقیم در همان اعلان فرستاده می‌شود و دیگر به‌جای ارسال در کلیپ‌بورد کپی نمی‌شود؛ اکشن پاسخ از خودِ اعلان زندهٔ گوشی خوانده می‌شود. اپ ساعت همان نسخهٔ ۵ است.
+**تازه در ۵.۲:** اپ ساعت یادش می‌ماند کیبورد برای پاسخ به کدام پیام باز شده (شناسه و نام فرستنده)، پس اگر وسط تایپ پیام تازه‌ای برسد دیگر پاسخ به آن پیام نمی‌رود و سرصفحهٔ «پاسخ به …» هم عوض نمی‌شود. اپ گوشی هم پیش از روشن‌کردن دسترسی اعلان‌ها پنجرهٔ هشدار حریم خصوصی را نشان می‌دهد. اپ گوشی ۵.۲ (versionCode 7)؛ اپ ساعت ۵ (نسخهٔ فروشگاه 5.0.0). پاسخ تایپ‌شده مستقیم در همان اعلان فرستاده می‌شود (۵.۱)؛ کلیپ‌بورد فقط وقتی است که اپ مبدأ «پاسخ مستقیم» نداشته باشد.
 
 ۱. **گوشی:** فایل `watch-replies-x-phone.apk` را روی گوشی اندروید ۱۲ به بالا نصب کن. اگر پرسید، «نصب از منابع ناشناس» را اجازه بده.
 ۲. برنامهٔ **Watch Replies X** را باز کن و اجازهٔ بلوتوث (دستگاه‌های اطراف) را بده.
@@ -43,7 +47,7 @@ WhatsApp، Telegram، SMS و اعلان‌های برنامه‌های دیگر 
 ۷. **زبان:** در اپ گوشی کارت **«زبان»** را باز کن و زبانت را انتخاب کن. اگر اپ ساعت باز بود، با تاج ببند و دوباره باز کن.
 ۸. **آزمایش:** دکمهٔ **«فرستادن پیام آزمایشی به ساعت»** را بزن و با یک پاسخ سریع یا متن تایپ‌شده جواب بده.
 
-پیام‌ها فقط از راه بلوتوث بین گوشی و ساعت جابه‌جا می‌شوند؛ چیزی جایی فرستاده نمی‌شود. اپ ساعت روی گوشی و ساعت واقعی هنوز آزمایش نشده است.
+پیام‌ها فقط از راه بلوتوث و بدون رمزنگاری بین گوشی و ساعت جابه‌جا می‌شوند؛ چیزی جایی فرستاده نمی‌شود. اپ ساعت نسخهٔ ۵ روی گوشی و ساعت واقعی آزمایش شده و رفع ایرادهای ۵.۲ با تست‌های میزبان بررسی شده است.
 
 ---
 
@@ -179,4 +183,13 @@ Nachrichten laufen nur über Bluetooth zwischen Telefon und Uhr; nichts wird hoc
 7. **Dil:** telefon uygulamasında **„Dil“** kartını aç ve dilini seç. Saat uygulaması açıksa taçla kapatıp yeniden aç.
 8. **Deneme:** **„Saate bir test mesajı gönder“** düğmesine bas ve hazır yanıtla ya da yazarak yanıtla.
 
-Mesajlar yalnızca telefon ile saat arasındaki Bluetooth bağlantısından geçer; hiçbir yere yüklenmez. Saat uygulaması henüz gerçek bir telefon ve saatte denenmedi.
+Mesajlar yalnızca telefon ile saat arasındaki Bluetooth bağlantısından şifrelenmeden geçer; hiçbir yere yüklenmez. Saat uygulamasının 5.0 sürümü gerçek bir telefon ve saatte denendi; 5.2 düzeltmeleri host testleriyle doğrulandı.
+
+---
+
+## Source and license
+
+- **Source:** this repository holds the watch app (`src/`), the phone app (`phone/src/`, Kotlin, no AndroidX), the build scripts (`tools/`), the browser preview (`preview/`) and the FMC store package (`store/apps/watch-replies-x/`).
+- **License:** MIT — see [LICENSE](LICENSE). The Vazirmatn fonts in `fonts/` are under the SIL Open Font License 1.1.
+- **Build:** `node tools/pack_app.mjs` builds the watch package (Rust, `thumbv7em-none-eabi`); `bash tools/build_phone_apk.sh` builds the phone APK (Kotlin + Android SDK 34, no Gradle); `bash tools/run_install_test.sh` runs the installer tests; for the watch host tests (Rust, `wasm32-wasip1`) use `tools/run_install_test.sh`'s README, `cargo test --target wasm32-wasip1`.
+- **Privacy:** the watch app sends sender names, message text and replies over the watch's Bluetooth app channel without encryption; see the warning at the top of this file and in the store page.

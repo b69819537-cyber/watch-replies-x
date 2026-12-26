@@ -1,0 +1,23 @@
+[package]
+name = "watch-replies-x"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Watch Replies X: remake of the CMF Watch Pro 2 replies app (no_std, no heap, three Vazirmatn bitmap fonts)"
+
+[dependencies]
+cmf-wp2-app = { path = "vendor/cmf-wp2-app" }
+
+[[bin]]
+name = "watch-replies-x"
+path = "src/main.rs"
+bench = false
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
+opt-level = "s"
+lto = true
+codegen-units = 1

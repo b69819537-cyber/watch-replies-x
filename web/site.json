@@ -1,0 +1,7 @@
+{
+  "name": "watch-replies-x",
+  "siteId": "0b9958a5-9935-46fb-8ed8-fd7f765ae237",
+  "manifest": "replies-x/web/deploy.json",
+  "production": "https://watch-replies-x-bwjo9u.freebuff.site",
+  "preview": "https://watch-replies-x-bwjo9u-preview.freebuff.site"
+}

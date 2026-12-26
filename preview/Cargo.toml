@@ -1,0 +1,24 @@
+[workspace]
+members = ["mock-sdk"]
+
+[package]
+name = "wp2-preview"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "Browser preview of Watch Replies X: the real app compiled to WebAssembly against a mock watch SDK"
+
+[lib]
+name = "wp2_preview"
+crate-type = ["cdylib"]
+path = "src/lib.rs"
+
+[dependencies]
+cmf-wp2-app = { path = "mock-sdk" }
+
+[profile.release]
+panic = "abort"
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true

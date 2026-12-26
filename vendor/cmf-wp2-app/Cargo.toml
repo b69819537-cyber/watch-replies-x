@@ -1,0 +1,6 @@
+[package]
+name = "cmf-wp2-app"
+description = "SDK for CMF Watch Pro 2 apps loaded by the cmf-watch-sdk loader (ABI 1)"
+edition = "2024"
+license = "MIT"
+version = "0.1.0"

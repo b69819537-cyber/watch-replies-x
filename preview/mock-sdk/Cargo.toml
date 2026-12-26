@@ -1,0 +1,10 @@
+[package]
+name = "cmf-wp2-app"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "Preview-only stand-in for the cmf-wp2-app SDK: framebuffer, event queue and phone link bridged to JavaScript"
+
+[lib]
+name = "cmf_wp2_app"
+path = "src/lib.rs"

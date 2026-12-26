@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Watch Replies X — پیش‌نمایش زنده</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="dot"></span>
+    <h1>Watch Replies X <small>ریمیک · پیش‌نمایش زندهٔ برنامه روی صفحهٔ ۴۶۶×۴۶۶ ساعت</small></h1>
+  </div>
+  <p class="sub"><span class="sub-long">ریمیک <b>Watch Replies Pro</b> با فونت‌های تازه (Vazirmatn Black ۲۴، Medium ۲۰، Bold ۱۵)، شش پوستهٔ رنگی، ساعت و وضعیت اتصال بالای صفحه، صفحهٔ تنظیمات، تاریخچهٔ لیستی، پاسخ‌های سریع روی صفحهٔ هشدار و کیبورد QWERTY. این همان کد Rust پروژه است (<code>src/main.rs</code>) که بدون تغییر برای مرورگر ساخته شده؛ SDK ساعت با یک لایهٔ واسط کوچک شبیه‌سازی شده است: صفحه، لمس، تاج، ویبره، ساعت، حافظهٔ تنظیمات و ارتباط با گوشی. <b>تازه: انتخاب زبان</b> — از «زبان گوشی و ساعت» یک زبان را انتخاب کنید (فارسی، انگلیسی، چینی، روسی، عربی، هندی، اسپانیایی، فرانسوی، آلمانی، ترکی)؛ متن‌های ساعت، پاسخ‌های سریع و کیبورد با همان زبان عوض می‌شوند و دیگر از زبان قبلی چیزی نمی‌ماند. متن پیام‌ها در هر زبانی هم تصویر و روی ساعت درست نشان داده می‌شود.</span><span class="sub-short">همین کد واقعی برنامه است که در مرورگر اجرا می‌شود. پایین‌تر گوشی همراه شبیه‌سازی‌شده است؛ پیام بفرستید و پاسخ ساعت را ببینید.</span></p>
+</header>
+
+<main class="layout">
+  <section class="watch-side">
+    <div class="watch" id="watch">
+      <div class="crown" id="crown" title="تاج؛ تنها دکمهٔ ساعت: چرخ ماوس = چرخاندن، کلیک = فشار دادن"></div>
+      <div class="bezel">
+        <canvas id="screen" width="466" height="466" aria-label="صفحهٔ ساعت"></canvas>
+        <div class="overlay" id="overlay" hidden>
+          <div class="overlay-card">
+            <strong id="overlayTitle"></strong>
+            <span id="overlayText"></span>
+            <button id="overlayBtn" class="primary" type="button" hidden></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="pad">
+      <button id="crownUp" class="pill" type="button" title="یک پله تاج به بالا">تاج ▲</button>
+      <button id="crownDown" class="pill" type="button" title="یک پله تاج به پایین">تاج ▼</button>
+      <button id="btnBack" class="pill" type="button">فشار تاج</button>
+      <button id="btnPause" class="pill" type="button">خاموش‌کردن صفحه</button>
+    </div>
+    <p class="hint">کلیک روی صفحه = لمس · چرخ ماوس روی تاج یا «تاج ▲▼» = چرخاندن تاج (اسکرول پیام و تاریخچه، انتخاب پاسخ سریع) · «فشار تاج» = همان تک‌دکمهٔ ساعت (بازگشت از هشدار/کیبورد/تاریخچه/تنظیمات، یا بستن برنامه) · «خاموش‌کردن صفحه» = حالت PAUSE ساعت</p>
+    <a class="jump" href="#phonePanel">فرستادن پیام از گوشی همراه ↓</a>
+    <div class="buzz"><span>موتور ویبره</span><i class="track"><b id="buzzBar"></b></i></div>
+  </section>
+
+  <section class="phone-side" id="phonePanel">
+    <div class="phone">
+      <div class="phone-head">
+        <div><strong>گوشی همراه</strong><span id="phoneState" class="tag on">متصل</span></div>
+        <label class="switch"><input type="checkbox" id="connToggle" checked><span>ارتباط با ساعت</span></label>
+      </div>
+      <div class="opts">
+        <span class="opt-label">پوستهٔ ساعت:</span>
+        <span class="swatches" id="themeRow" aria-label="پوستهٔ رنگ"></span>
+        <label class="switch"><input type="checkbox" id="vibToggle" checked><span>لرزش ساعت</span></label>
+        <span class="opt-label">زبان گوشی و ساعت:</span>
+        <select id="langSel" aria-label="زبان گوشی و ساعت"></select>
+      </div>
+      <div class="chat" id="chat"><div class="empty">هنوز پیامی رد و بدل نشده است.<br>یک «پیام آماده» انتخاب کنید یا متن بنویسید.<br>«پیام آزمایشی» = یک پیام دوم برای دیدن صفحهٔ هشدار.</div></div>
+      <div class="composer">
+        <select id="preset" aria-label="پیام آماده"><option value="">پیام آماده…</option></select>
+        <div class="row">
+          <input id="appInput" value="whatsapp" placeholder="برنامه (whatsapp، telegram، sms…)" aria-label="برنامه">
+          <input id="senderInput" value="سارا" placeholder="فرستنده" aria-label="فرستنده">
+        </div>
+        <textarea id="msgText" rows="2" placeholder="متن پیام — فارسی، انگلیسی یا هر زبان دیگر…" aria-label="متن پیام"></textarea>
+        <div class="row between">
+          <span class="count" id="charCount">۰ / ۶۰۰ بایت</span>
+          <button id="sendBtn" class="primary" type="button">فرستادن پیام به ساعت</button>
+        </div>
+      </div>
+    </div>
+    <details class="logbox" open>
+      <summary>فریم‌های رد و بدل‌شده بین ساعت و گوشی (M|، IB|، SET|، Q|، CMD:REPLY و…)</summary>
+      <div id="log" class="log"></div>
+    </details>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

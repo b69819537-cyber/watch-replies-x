@@ -1,0 +1,13 @@
+# Build output
+/build/
+/target/
+/preview/target/
+
+# Generated copy of the watch package inside the phone app
+/phone/assets/watch-replies-x.wp2app
+
+# Signing key: keep it private and back it up (Android needs the same key for app updates)
+/phone/release.keystore
+
+# Built preview module
+/preview/www/wp2_preview.wasm
